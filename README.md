@@ -1,7 +1,7 @@
 <!--THEME:START-->
 <div align="center">
 
-<img src="assets/banner-natal.svg" width="100%" alt="Banner"/>
+<img src="assets/banner-anonovo.svg" width="100%" alt="Banner"/>
 
 </div>
 <!--THEME:END-->
